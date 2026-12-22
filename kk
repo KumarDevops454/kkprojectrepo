@@ -1,1 +1,3 @@
-Hi my name is Kumar i'm a passionate learner.
+Hi my name is Kumar.
+
+Welcme to Devops Aiops adventure, Be exited, be crazy
